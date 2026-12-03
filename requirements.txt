@@ -1,0 +1,10 @@
+# keras-rl2 needs TensorFlow 2.15 and the pre-0.26 Gym API
+tensorflow==2.15.*
+keras-rl2==1.0.5
+gym==0.25.2
+numpy<2
+pandas
+matplotlib
+seaborn
+scikit-learn
+jupyter

@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+# fruit photos and trained weights are not in the repo
+data/
+train/
+valid/
+*.zip
+*.h5f*
